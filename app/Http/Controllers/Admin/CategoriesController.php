@@ -30,7 +30,7 @@ class CategoriesController extends Controller
         return view('admin.Categorie.create');
     }
 
-    /**
+    /** 
      * Store a newly created resource in storage.
      */
     public function store(Request $request)
